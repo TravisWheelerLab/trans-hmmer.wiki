@@ -1,3 +1,6 @@
+*** Warning: This is not the primary repository of HMMER. Please find the official repo at: https://github.com/EddyRivasLab/hmmer ***
+
+
 HMMER uses a popular git workflow that's often just called
 "git flow". Go read the [2010 blog post by Vincent
 Driessen](http://nvie.com/posts/a-successful-git-branching-model/)
